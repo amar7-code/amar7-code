@@ -60,43 +60,6 @@ I enjoy turning ideas into working products, working with databases and APIs, an
 
 ---
 
-## 📌 Featured Projects
-
-### 🐠 Rajaquatics — Aquarium E-Commerce Platform
-
-A full-stack e-commerce platform designed for aquarium and aquatic-product sales.
-
-**Built with:** Flask • PostgreSQL • JavaScript • Cloudinary • Supabase
-
-**Highlights:**
-
-* 🔐 User authentication and account management
-* 🛒 Shopping cart and checkout functionality
-* 👨‍💼 Admin product and category management
-* 📦 Order and delivery management
-* ⭐ Product reviews
-* 🖼️ Cloud-based image storage with Cloudinary
-* 💳 Payment integration
-* 🗄️ PostgreSQL database hosted with Supabase
-
----
-
-### 🛠️ NexWork — Service Marketplace
-
-A full-stack marketplace platform connecting users with service providers.
-
-**Built with:** Flask • MongoDB • JavaScript • HTML • CSS
-
-**Highlights:**
-
-* 🔐 Authentication
-* 👤 User and service-provider functionality
-* 📅 Booking workflow
-* 🗄️ MongoDB database integration
-* 🖥️ Responsive web interface
-
----
-
 ## 🌱 Currently Learning
 
 * 🏗️ Software architecture and clean code
@@ -113,14 +76,6 @@ A full-stack marketplace platform connecting users with service providers.
 > Build it. Break it. Understand it. Improve it.
 
 I believe the best way to learn software development is by building real projects, solving problems, understanding why things work, and continuously improving the implementation.
-
----
-
-## 📊 GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amar7-code\&show_icons=true\&theme=github_dark\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amar7-code\&layout=compact\&theme=github_dark\&hide_border=true)
 
 ---
 
